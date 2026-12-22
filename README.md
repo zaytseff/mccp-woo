@@ -43,8 +43,9 @@ The store completes the transaction.
 * Ethereum
 * BNB SMART CHAIN
 * TON/GRAM
-* USDC (TRC20), USDC (ERC20), USDC (BEP20)
-* USDT (TRC20), USDT (ERC20), USDT (BEP20), USDT (TON)
+* Solana
+* USDC - TRC20, ERC20, BEP20, SOL
+* USDT - TRC20, ERC20, BEP20, TON, SOL
 
     ---
     <sup>1</sup> - For testing only.
@@ -101,6 +102,11 @@ Cancel and return the rest amount directly to the customers.
 > The plugin uses the free Rest API of the Apirone crypto payment gateway. The pricing page [https://apirone.com/pricing](https://apirone.com/pricing)
 
 ## Changelog
+
+### Version 3.2.2 | 22.12.2026
+
+* Solana support is ready.
+* SDK up to 2.2.2
 
 ### Version 3.2.1 | 08.10.2026
 

@@ -62,16 +62,16 @@
         },
         {
             "name": "apirone/apirone-sdk-php",
-            "version": "2.2.1",
+            "version": "2.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Apirone/apirone-sdk-php.git",
-                "reference": "e1618ee5739aac3ffe41e426b90928f4dec55d93"
+                "reference": "884b46220c5ee920f2a792abd5f4d6d90f226f96"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Apirone/apirone-sdk-php/zipball/e1618ee5739aac3ffe41e426b90928f4dec55d93",
-                "reference": "e1618ee5739aac3ffe41e426b90928f4dec55d93",
+                "url": "https://api.github.com/repos/Apirone/apirone-sdk-php/zipball/884b46220c5ee920f2a792abd5f4d6d90f226f96",
+                "reference": "884b46220c5ee920f2a792abd5f4d6d90f226f96",
                 "shasum": ""
             },
             "require": {
@@ -109,9 +109,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Apirone/apirone-sdk-php/issues",
-                "source": "https://github.com/Apirone/apirone-sdk-php/tree/2.2.1"
+                "source": "https://github.com/Apirone/apirone-sdk-php/tree/2.2.2"
             },
-            "time": "2026-11-24T08:24:46+00:00"
+            "time": "2026-12-15T10:00:47+00:00"
         }
     ],
     "packages-dev": [],
