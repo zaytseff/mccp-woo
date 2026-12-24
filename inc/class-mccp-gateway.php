@@ -235,6 +235,8 @@ class WC_MCCP extends WC_Payment_Gateway
 
     public function mccp_invoice_data()
     {
+        // Suppress php 8.5 warning for http_response_code()
+        ini_set('display_errors', 0);
         if (array_key_exists('invoice', $_GET)) {
             $invoice = sanitize_text_field($_GET['invoice']);
             return Api::invoices($invoice, self::order_status_update(Invoice::get($invoice)));
