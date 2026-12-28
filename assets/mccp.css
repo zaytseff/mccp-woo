@@ -102,6 +102,13 @@ select#mccp_currency {
     background-image: url(img/currencies/tton.svg);
 }
 
+.coin-icon.sol {
+    background-image: url(img/currencies/sol.svg);
+}
+.coin-icon.tsol {
+    background-image: url(img/currencies/tsol.svg);
+}
+
 .coin-icon.usdc {
     background-image: url(img/currencies/usdc.svg);
 }

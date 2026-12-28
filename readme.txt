@@ -4,7 +4,7 @@ Contributors: zaytseff
 Tags: accept, bitcoin, litecoin, usdt, crypto
 Tested up to: 7.1
 WC Tested up to: 11.2.0
-Stable tag: 3.2.1
+Stable tag: 3.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,8 +43,9 @@ The store completes the transaction.
 * Ethereum
 * BNB SMART CHAIN
 * TON/GRAM
-* USDC (TRC20), USDC (ERC20), USDC (BEP20)
-* USDT (TRC20), USDT (ERC20), USDT (BEP20), USDT (TON)
+* Solana
+* USDC - TRC20, ERC20, BEP20, SOL
+* USDT - TRC20, ERC20, BEP20, TON, SOL
   
 == Installation via WordPress Plugin Manager ==
 Go to WordPress Admin panel > Plugins > Add New in the admin panel.
@@ -90,6 +91,11 @@ The plugin uses the free Rest API of the Apirone crypto payment gateway. The pri
 CRITICAL SECURITY UPDATE: This release fixes a major vulnerability. Please update immediately to secure your site.
 
 == Changelog ==
+
+= Version 3.2.2 | 28.12.2026 =
+
+- Solana support is ready.
+- SDK up to 2.2.4
 
 = Version 3.2.1 | 08.10.2026 =
 
