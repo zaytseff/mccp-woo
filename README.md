@@ -103,10 +103,10 @@ Cancel and return the rest amount directly to the customers.
 
 ## Changelog
 
-### Version 3.2.2 | 22.12.2026
+### Version 3.2.2 | 28.12.2026
 
 * Solana support is ready.
-* SDK up to 2.2.2
+* SDK up to 2.2.4
 
 ### Version 3.2.1 | 08.10.2026
 
